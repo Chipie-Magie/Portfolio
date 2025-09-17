@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C.R. Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- En-tête NOM + Bouton Gooey -->
+
+    <header>
+      <div id="name">
+        <h1>Cindy Rousseville</h1>
+        <h2>Développeuse Web et Web Mobile</h2>
+      </div>
+      <div id="button-container">
+        <button class="gooey-btn">Me contacter</button>
+      </div>
+      <svg width="0" height="0" style="position: absolute">
+        <filter id="goo" x="-50%" y="-50%" width="200%" height="200%">
+          <feComponentTransfer>
+            <feFuncA type="discrete" tableValues="0 1"></feFuncA>
+          </feComponentTransfer>
+          <feGaussianBlur stdDeviation="5"></feGaussianBlur>
+          <feComponentTransfer>
+            <feFuncA type="table" tableValues="-5 11"></feFuncA>
+          </feComponentTransfer>
+        </filter>
+      </svg>
+    </header>
+
+    <main>
+      <!-- Section Hero : Pixel + Menu -->
+
+      <section id="hero">
+        <canvas id="canvas2"></canvas>
+        <nav>
+          <a href="#about">À propos</a>
+          <a href="#competences">Compétences</a>
+          <a href="#works">Mes travaux</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </section>
+
+      <!-- Section à propos -->
+      <section id="about">
+        <h2>À propos de moi</h2>
+        <p>
+          Passionnée par le développement web, je crée des expériences
+          interactives et visuellement attrayantes.
+        </p>
+      </section>
+
+      <!-- Section compétences -->
+      <section id="competences">
+        <h2>Compétences</h2>
+        <ul>
+          <li>HTML5, CSS3, JavaScript</li>
+          <li>Frameworks : React, Vue.js</li>
+          <li>Design Responsive</li>
+          <li>Optimisation des performances</li>
+        </ul>
+      </section>
+
+      <!-- Section mes travaux -->
+      <section id="works">
+        <h2>Mes travaux</h2>
+        <p>Voici quelques-uns de mes projets récents :</p>
+        <ul>
+          <li><a href="#">Projet 1</a></li>
+          <li><a href="#">Projet 2</a></li>
+          <li><a href="#">Projet 3</a></li>
+        </ul>
+      </section>
+
+      <!-- Section contact -->
+      <section id="contact">
+        <h2>Me contacter</h2>
+        <p>Email : contact@cindyrousseville.fr</p>
+        <p>Téléphone : 0659649117</p>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2024 Cindy Rousseville. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="scriptbutton.js"></script>
+  </body>
+</html>
