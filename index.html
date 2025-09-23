@@ -5,86 +5,189 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>C.R. Portfolio</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="styleplanete.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
   </head>
   <body>
-    <!-- En-tête NOM + Bouton Gooey -->
+    <!-- En-tête NOM + Menu principal -->
 
     <header>
       <div id="name">
-        <h1>Cindy Rousseville</h1>
-        <h2>Développeuse Web et Web Mobile</h2>
+        <h1>Cindy<br />Rousseville</h1>
       </div>
-      <div id="button-container">
-        <button class="gooey-btn">Me contacter</button>
-      </div>
-      <svg width="0" height="0" style="position: absolute">
-        <filter id="goo" x="-50%" y="-50%" width="200%" height="200%">
-          <feComponentTransfer>
-            <feFuncA type="discrete" tableValues="0 1"></feFuncA>
-          </feComponentTransfer>
-          <feGaussianBlur stdDeviation="5"></feGaussianBlur>
-          <feComponentTransfer>
-            <feFuncA type="table" tableValues="-5 11"></feFuncA>
-          </feComponentTransfer>
-        </filter>
-      </svg>
+      <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#about">Compétences</a>
+        <a href="#works">Mes travaux</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </header>
 
     <main>
-      <!-- Section Hero : Pixel + Menu -->
+      <!-- Section Hero : Accroche + Pixel + Bouton gooey -->
 
       <section id="hero">
+        <div class="hero-presentation">
+          <h1><span class="highlight">CRÉATIVE</span><br />& DYNAMIQUE</h1>
+          <p>
+            Développeuse web passionnée, j’exprime ma créativité à travers des
+            projets audacieux et uniques.
+          </p>
+          <button
+            class="gooey-btn"
+            type="button"
+            onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'});"
+          >
+            Me contacter
+          </button>
+        </div>
+        <svg width="0" height="0" style="position: absolute">
+          <filter id="goo" x="-50%" y="-50%" width="200%" height="200%">
+            <feComponentTransfer>
+              <feFuncA type="discrete" tableValues="0 1"></feFuncA>
+            </feComponentTransfer>
+            <feGaussianBlur stdDeviation="5"></feGaussianBlur>
+            <feComponentTransfer>
+              <feFuncA type="table" tableValues="-5 11"></feFuncA>
+            </feComponentTransfer>
+          </filter>
+        </svg>
         <canvas id="canvas2"></canvas>
-        <nav>
-          <a href="#about">À propos</a>
-          <a href="#competences">Compétences</a>
-          <a href="#works">Mes travaux</a>
-          <a href="#contact">Contact</a>
-        </nav>
       </section>
 
-      <!-- Section à propos -->
+      <!-- Section Présentation : à propos + compétences -->
+
       <section id="about">
-        <h2>À propos de moi</h2>
-        <p>
-          Passionnée par le développement web, je crée des expériences
-          interactives et visuellement attrayantes.
-        </p>
-      </section>
+        <div class="presentation">
+          <h2>Mon univers : Présentation & technologies</h2>
+          <p>
+            Salut ! Je suis Cindy, passionnée par le développement web/mobile et
+            les nouvelles technologies. Je transforme des idées complexes en
+            expériences digitales intuitives et interactives.
+          </p>
+          <p>Je maîtrise notamment :</p>
+          <p>JavaScript, React, Node.js, Python,</p>
+          <p>
+            je suis toujours curieuse d’explorer de nouvelles façons de créer
+            des interfaces engageantes.
+          </p>
+          <p>
+            Mon objectif ? Que chaque projet ne soit pas seulement fonctionnel,
+            mais aussi vivant et interactif, et qu’il raconte une histoire que
+            les utilisateurs peuvent explorer.
+          </p>
+        </div>
+        <!-- Système solaire  -->
 
-      <!-- Section compétences -->
-      <section id="competences">
-        <h2>Compétences</h2>
-        <ul>
-          <li>HTML5, CSS3, JavaScript</li>
-          <li>Frameworks : React, Vue.js</li>
-          <li>Design Responsive</li>
-          <li>Optimisation des performances</li>
-        </ul>
+        <div class="planete">
+          <div class="solar-system">
+            <div class="sun"></div>
+
+            <div class="orbit mercury-orbit">
+              <div class="planet mercury">
+                <i class="devicon-html5-plain colored"></i>
+              </div>
+            </div>
+
+            <div class="orbit venus-orbit">
+              <div class="planet venus">
+                <i class="devicon-css3-plain colored"></i>
+              </div>
+            </div>
+
+            <div class="orbit earth-orbit">
+              <div class="planet earth">
+                <i class="devicon-javascript-plain colored"></i>
+              </div>
+            </div>
+
+            <div class="orbit mars-orbit">
+              <div class="planet mars">
+                <i class="devicon-react-original colored"></i>
+              </div>
+            </div>
+
+            <div class="orbit jupiter-orbit">
+              <div class="planet jupiter">
+                <i class="devicon-nodejs-plain colored"></i>
+              </div>
+            </div>
+
+            <div class="orbit saturn-orbit">
+              <div class="planet saturn">
+                <i class="devicon-git-plain colored"></i>
+              </div>
+            </div>
+
+            <div class="orbit uranus-orbit">
+              <div class="planet uranus gitub">
+                <i class="devicon-github-original plain"></i>
+              </div>
+            </div>
+
+            <div class="orbit neptune-orbit">
+              <div class="planet neptune">
+                <i class="devicon-android-plain colored"></i>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       <!-- Section mes travaux -->
-      <section id="works">
+      <section id="works" class="works">
         <h2>Mes travaux</h2>
-        <p>Voici quelques-uns de mes projets récents :</p>
-        <ul>
-          <li><a href="#">Projet 1</a></li>
-          <li><a href="#">Projet 2</a></li>
-          <li><a href="#">Projet 3</a></li>
-        </ul>
+        <h3>Voici quelques-uns de mes projets récents :</h3>
+        <div class="works-grid">
+
+          <!-- CARTE 1 -->
+       <div class="card">
+      <h3>Coeur Linker</h3>
+      <p>Coeur connecté piloté par une application.</p>
+      <img src="img/Capturecl.JPG" alt="Apperçu du projet 1" class="card-img" />
+      <a href="https://chipie-magie.github.io/coeur-linker/" target="_blank" class="btn">Voir le projet</a>
+    </div>
+
+    <div class="card">
+      <h3>Coquillette Story</h3>
+      <p>Une courte description de ce que tu as fait ou testé.</p>
+      <a href="#" class="btn">Voir le projet</a>
+    </div>
+
+    <div class="card">
+      <h3>Jeux JS</h3>
+      <p>Une courte description de ce que tu as fait ou testé.</p>
+      <a href="#" class="btn">Voir le projet</a>
+    </div>
+
+    <div class="card">
+      <h3>Projet 4</h3>
+      <p>Une courte description de ce que tu as fait ou testé.</p>
+      <a href="#" class="btn">Voir le projet</a>
+    </div>
       </section>
 
       <!-- Section contact -->
       <section id="contact">
-        <h2>Me contacter</h2>
-        <p>Email : contact@cindyrousseville.fr</p>
-        <p>Téléphone : 0659649117</p>
+        <h2>Contact</h2>
+        <p>
+          Vous avez un projet web ou mobile en tête ? N'hésitez pas à me
+          contacter ! que ce soit pour collaborer, poser une question développer
+          une idée, je serai ravie d'échanger avec vous.
+        </p>
+        <p>Vous pouvez m'envoyer un mail à :</p>
+        <span class="color-orange">contact@cindyrousseville.fr</span>
+        <p>Ou m'appeler au :</p>
+        <span class="color-orange">06 59 64 91 17</span>
       </section>
     </main>
     <footer>
-      <p>&copy; 2024 Cindy Rousseville. Tous droits réservés.</p>
+      <p>&copy; 2025 Cindy Rousseville. Tous droits réservés.</p>
+      <p><a href="/mentions-legales.html">Mentions légales</a></p>
     </footer>
-
     <script src="script.js"></script>
     <script src="scriptbutton.js"></script>
   </body>

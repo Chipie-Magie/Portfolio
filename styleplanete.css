@@ -1,0 +1,137 @@
+.solar-system {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  transform: scale(0.9);
+  margin: 0 auto;
+}
+
+.sun {
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle, yellow, orange);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 40px 20px rgba(255, 200, 0, 0.6);
+}
+
+/* Orbits */
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: spin linear infinite;
+}
+
+.orbit .planet {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.orbit .planet i {
+  font-size: 50px;
+}
+
+/* Orbites spécifiques (taille + vitesse + taille planète) */
+.mercury-orbit {
+  width: 120px;
+  height: 120px;
+  animation-duration: 4s;
+}
+.mercury {
+  width: 28px;
+  height: 28px;
+}
+
+.venus-orbit {
+  width: 160px;
+  height: 160px;
+  animation-duration: 6s;
+}
+.venus {
+  width: 32px;
+  height: 32px;
+}
+
+.earth-orbit {
+  width: 200px;
+  height: 200px;
+  animation-duration: 8s;
+}
+.earth {
+  width: 34px;
+  height: 34px;
+}
+
+.mars-orbit {
+  width: 240px;
+  height: 240px;
+  animation-duration: 10s;
+}
+.mars {
+  width: 30px;
+  height: 30px;
+}
+
+.jupiter-orbit {
+  width: 300px;
+  height: 300px;
+  animation-duration: 12s;
+}
+.jupiter {
+  width: 40px;
+  height: 40px;
+}
+
+.saturn-orbit {
+  width: 360px;
+  height: 360px;
+  animation-duration: 14s;
+}
+.saturn {
+  width: 38px;
+  height: 38px;
+}
+
+.uranus-orbit {
+  width: 420px;
+  height: 420px;
+  animation-duration: 16s;
+}
+.uranus {
+  width: 34px;
+  height: 34px;
+  color: white;
+}
+
+.neptune-orbit {
+  width: 480px;
+  height: 480px;
+  animation-duration: 18s;
+}
+.neptune {
+  width: 34px;
+  height: 34px;
+}
+
+/* Animation orbitale */
+@keyframes spin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
